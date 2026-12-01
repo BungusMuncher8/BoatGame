@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 9844d86b4e15547f5bbdd585ae689946
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7685298882521258075
+    second: Harpoon Fire_0
+  - first:
+      213: -6297672181764373168
+    second: Harpoon Fire_1
+  - first:
+      213: -3919294969548949671
+    second: Harpoon Fire_2
+  - first:
+      213: -7289193774137970102
+    second: Harpoon Fire_3
+  - first:
+      213: 3726340411956637904
+    second: Harpoon Fire_4
+  - first:
+      213: -2701037547685835224
+    second: Harpoon Fire_5
+  - first:
+      213: -1530975308062495629
+    second: Harpoon Fire_6
+  - first:
+      213: -2268822872473074148
+    second: Harpoon Fire_7
+  - first:
+      213: -1028007871311321217
+    second: Harpoon Fire_8
+  - first:
+      213: 8920084287600948230
+    second: Harpoon Fire_9
+  - first:
+      213: 3606310821197522208
+    second: Harpoon Fire_10
+  - first:
+      213: 5588770755208469411
+    second: Harpoon Fire_11
+  - first:
+      213: -579226000967831424
+    second: Harpoon Fire_12
+  - first:
+      213: -3133441419982939108
+    second: Harpoon Fire_13
+  - first:
+      213: 5970171454152771155
+    second: Harpoon Fire_14
+  - first:
+      213: 2955788842681322145
+    second: Harpoon Fire_15
+  - first:
+      213: -3741090076370300232
+    second: Harpoon Fire_16
+  - first:
+      213: -7906847539516910194
+    second: Harpoon Fire_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Harpoon Fire_0
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1878
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72d928265585590800000000000000
+      internalID: -7685298882521258075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_1
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 1878
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0554316648c2a98a0800000000000000
+      internalID: -6297672181764373168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_2
+      rect:
+        serializedVersion: 2
+        x: 4666
+        y: 1878
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9573f029dfddb99c0800000000000000
+      internalID: -3919294969548949671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_3
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 1631
+        width: 593
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a427489d1e497da90800000000000000
+      internalID: -7289193774137970102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_4
+      rect:
+        serializedVersion: 2
+        x: 2911
+        y: 1631
+        width: 593
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0bbd69cde96b330800000000000000
+      internalID: 3726340411956637904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_5
+      rect:
+        serializedVersion: 2
+        x: 4823
+        y: 1631
+        width: 593
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e813d39acf38ad0800000000000000
+      internalID: -2701037547685835224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1536
+        width: 12
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c6a0b9112e0cae0800000000000000
+      internalID: -1530975308062495629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_7
+      rect:
+        serializedVersion: 2
+        x: 3086
+        y: 1536
+        width: 12
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1606f34e958380e0800000000000000
+      internalID: -2268822872473074148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_8
+      rect:
+        serializedVersion: 2
+        x: 4998
+        y: 1536
+        width: 11
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77ee24a948cbb1f0800000000000000
+      internalID: -1028007871311321217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_9
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 798
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6047ff026618acb70800000000000000
+      internalID: 8920084287600948230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_10
+      rect:
+        serializedVersion: 2
+        x: 2782
+        y: 798
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0252027b5903c0230800000000000000
+      internalID: 3606310821197522208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_11
+      rect:
+        serializedVersion: 2
+        x: 4733
+        y: 798
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abda4b246d4f8d40800000000000000
+      internalID: 5588770755208469411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_12
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 551
+        width: 593
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08074af550d26f7f0800000000000000
+      internalID: -579226000967831424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_13
+      rect:
+        serializedVersion: 2
+        x: 2939
+        y: 551
+        width: 593
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cdb6551a7c384d0800000000000000
+      internalID: -3133441419982939108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_14
+      rect:
+        serializedVersion: 2
+        x: 4890
+        y: 551
+        width: 593
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35604f46e4f4ad250800000000000000
+      internalID: 5970171454152771155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_15
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 456
+        width: 12
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa451fba42150920800000000000000
+      internalID: 2955788842681322145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_16
+      rect:
+        serializedVersion: 2
+        x: 3114
+        y: 456
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2953d856af41cc0800000000000000
+      internalID: -3741090076370300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpoon Fire_17
+      rect:
+        serializedVersion: 2
+        x: 5065
+        y: 456
+        width: 12
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e855ce91e0c354290800000000000000
+      internalID: -7906847539516910194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Harpoon Fire_0: -7685298882521258075
+      Harpoon Fire_1: -6297672181764373168
+      Harpoon Fire_10: 3606310821197522208
+      Harpoon Fire_11: 5588770755208469411
+      Harpoon Fire_12: -579226000967831424
+      Harpoon Fire_13: -3133441419982939108
+      Harpoon Fire_14: 5970171454152771155
+      Harpoon Fire_15: 2955788842681322145
+      Harpoon Fire_16: -3741090076370300232
+      Harpoon Fire_17: -7906847539516910194
+      Harpoon Fire_2: -3919294969548949671
+      Harpoon Fire_3: -7289193774137970102
+      Harpoon Fire_4: 3726340411956637904
+      Harpoon Fire_5: -2701037547685835224
+      Harpoon Fire_6: -1530975308062495629
+      Harpoon Fire_7: -2268822872473074148
+      Harpoon Fire_8: -1028007871311321217
+      Harpoon Fire_9: 8920084287600948230
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
