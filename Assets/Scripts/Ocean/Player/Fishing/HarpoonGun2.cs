@@ -7,6 +7,7 @@ public class HarpoonGun2 : MonoBehaviour
     [Header("Refrences")]
     [SerializeField] private GameObject player;
     public GameObject harpoon;
+    [SerializeField] private GameObject head;
     [SerializeField] private GameObject line;
     [SerializeField] private LineRenderer fishingLine;    
     [SerializeField] private Transform headHolder;   
@@ -97,6 +98,7 @@ public class HarpoonGun2 : MonoBehaviour
 
     private void PrepHarpoon()
     {
+        head.SetActive(true);
         isFishing = true;
         canCast = false;
         canFire = true;
@@ -108,6 +110,7 @@ public class HarpoonGun2 : MonoBehaviour
 
     public void StowHarpoon()
     {
+         head.SetActive(false);
         isFishing = false;  
         canCast = true;
         canFire= false;
