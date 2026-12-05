@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: f595e4a3ec03c4a78b663729a2a9dd93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3039010228176627087
+    second: Data Tower Lights_0
+  - first:
+      213: 6004260410113125923
+    second: Data Tower Lights_1
+  - first:
+      213: -3968298338283442715
+    second: Data Tower Lights_2
+  - first:
+      213: -4258583442290460466
+    second: Data Tower Lights_3
+  - first:
+      213: 6893800536787651901
+    second: Data Tower Lights_4
+  - first:
+      213: -5910096146906033537
+    second: Data Tower Lights_5
+  - first:
+      213: -6691914226094105913
+    second: Data Tower Lights_6
+  - first:
+      213: 4298836745439404741
+    second: Data Tower Lights_7
+  - first:
+      213: -8124203507138439410
+    second: Data Tower Lights_8
+  - first:
+      213: 698634427733408084
+    second: Data Tower Lights_9
+  - first:
+      213: 3796490570895567747
+    second: Data Tower Lights_10
+  - first:
+      213: 3480538018107665137
+    second: Data Tower Lights_11
+  - first:
+      213: 3063977304701741817
+    second: Data Tower Lights_12
+  - first:
+      213: -2679024089125661923
+    second: Data Tower Lights_13
+  - first:
+      213: 8960644811686407877
+    second: Data Tower Lights_14
+  - first:
+      213: 6531355670117133286
+    second: Data Tower Lights_15
+  - first:
+      213: -8199290267969562802
+    second: Data Tower Lights_16
+  - first:
+      213: 8527641985225520822
+    second: Data Tower Lights_17
+  - first:
+      213: 1579284441914965466
+    second: Data Tower Lights_18
+  - first:
+      213: -4616510157493167000
+    second: Data Tower Lights_19
+  - first:
+      213: -1806719195208590429
+    second: Data Tower Lights_20
+  - first:
+      213: 623623984011577304
+    second: Data Tower Lights_21
+  - first:
+      213: 5691224964294158198
+    second: Data Tower Lights_22
+  - first:
+      213: -1645725951875258006
+    second: Data Tower Lights_23
+  - first:
+      213: 4991144592580087922
+    second: Data Tower Lights_24
+  - first:
+      213: 2746560393919521267
+    second: Data Tower Lights_25
+  - first:
+      213: 2397401263901972102
+    second: Data Tower Lights_26
+  - first:
+      213: 3078972763836988477
+    second: Data Tower Lights_27
+  - first:
+      213: -8575212373336504695
+    second: Data Tower Lights_28
+  - first:
+      213: 8899284919841911282
+    second: Data Tower Lights_29
+  - first:
+      213: 8298029888720754068
+    second: Data Tower Lights_30
+  - first:
+      213: -749253826506551385
+    second: Data Tower Lights_31
+  - first:
+      213: 7152414812270795606
+    second: Data Tower Lights_32
+  - first:
+      213: -5759117851433016264
+    second: Data Tower Lights_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Data Tower Lights_0
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 1390
+        width: 8
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ad0c08c4443d5d0800000000000000
+      internalID: -3039010228176627087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_1
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1391
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eebb3f70b635350800000000000000
+      internalID: 6004260410113125923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_2
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1391
+        width: 14
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eda7dfafa5cde8c0800000000000000
+      internalID: -3968298338283442715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_3
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1390
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8bae31ce876e4c0800000000000000
+      internalID: -4258583442290460466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_4
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1391
+        width: 14
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d00a33013bbaf50800000000000000
+      internalID: 6893800536787651901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_5
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1391
+        width: 13
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72d24f0ede1bfda0800000000000000
+      internalID: -5910096146906033537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_6
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1391
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca1746777b8123a0800000000000000
+      internalID: -6691914226094105913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_7
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 531
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2ef476e3988ab30800000000000000
+      internalID: 4298836745439404741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_8
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 533
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07d70244f7014f80800000000000000
+      internalID: -8124203507138439410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_9
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 532
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45978ec7f4c02b900800000000000000
+      internalID: 698634427733408084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_10
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 534
+        width: 58
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ba95f3f08dfa430800000000000000
+      internalID: 3796490570895567747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_11
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 535
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faac8403ea5d4030800000000000000
+      internalID: 3480538018107665137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_12
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 536
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa2b9eff1f658a20800000000000000
+      internalID: 3063977304701741817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_13
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 537
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1353f6f8c132dad0800000000000000
+      internalID: -2679024089125661923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_14
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 540
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cee30f0bfa9a5c70800000000000000
+      internalID: 8960644811686407877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_15
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 539
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eba01b906904aa50800000000000000
+      internalID: 6531355670117133286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_16
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 530
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e475b5761f4463e80800000000000000
+      internalID: -8199290267969562802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_17
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 530
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6f2154435485670800000000000000
+      internalID: 8527641985225520822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_18
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 530
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add74af15debae510800000000000000
+      internalID: 1579284441914965466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_19
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 530
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c13a8987cdeefb0800000000000000
+      internalID: -4616510157493167000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_20
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 519
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab56b0e67e3de6e0800000000000000
+      internalID: -1806719195208590429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_21
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 508
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d78c6895be87a800800000000000000
+      internalID: 623623984011577304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_22
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 510
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677a69d93fa4bfe40800000000000000
+      internalID: 5691224964294158198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_23
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 511
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6965d857f43929e0800000000000000
+      internalID: -1645725951875258006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_24
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 516
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270195f009b144540800000000000000
+      internalID: 4991144592580087922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_25
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 508
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1eab9502ebd1620800000000000000
+      internalID: 2746560393919521267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_26
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 498
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68613fe5fb7454120800000000000000
+      internalID: 2397401263901972102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_27
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 497
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c3b956a65baba20800000000000000
+      internalID: 3078972763836988477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_28
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 501
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9864eb5a7c9bef880800000000000000
+      internalID: -8575212373336504695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_29
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 479
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1fa22fb7c908b70800000000000000
+      internalID: 8899284919841911282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_30
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 476
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49556cc0836882370800000000000000
+      internalID: 8298029888720754068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_31
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 469
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af89705d9d1a95f0800000000000000
+      internalID: -749253826506551385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_32
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 470
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b94ab606b724360800000000000000
+      internalID: 7152414812270795606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Data Tower Lights_33
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 478
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83469b5c3d08310b0800000000000000
+      internalID: -5759117851433016264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Data Tower Lights_0: -3039010228176627087
+      Data Tower Lights_1: 6004260410113125923
+      Data Tower Lights_10: 3796490570895567747
+      Data Tower Lights_11: 3480538018107665137
+      Data Tower Lights_12: 3063977304701741817
+      Data Tower Lights_13: -2679024089125661923
+      Data Tower Lights_14: 8960644811686407877
+      Data Tower Lights_15: 6531355670117133286
+      Data Tower Lights_16: -8199290267969562802
+      Data Tower Lights_17: 8527641985225520822
+      Data Tower Lights_18: 1579284441914965466
+      Data Tower Lights_19: -4616510157493167000
+      Data Tower Lights_2: -3968298338283442715
+      Data Tower Lights_20: -1806719195208590429
+      Data Tower Lights_21: 623623984011577304
+      Data Tower Lights_22: 5691224964294158198
+      Data Tower Lights_23: -1645725951875258006
+      Data Tower Lights_24: 4991144592580087922
+      Data Tower Lights_25: 2746560393919521267
+      Data Tower Lights_26: 2397401263901972102
+      Data Tower Lights_27: 3078972763836988477
+      Data Tower Lights_28: -8575212373336504695
+      Data Tower Lights_29: 8899284919841911282
+      Data Tower Lights_3: -4258583442290460466
+      Data Tower Lights_30: 8298029888720754068
+      Data Tower Lights_31: -749253826506551385
+      Data Tower Lights_32: 7152414812270795606
+      Data Tower Lights_33: -5759117851433016264
+      Data Tower Lights_4: 6893800536787651901
+      Data Tower Lights_5: -5910096146906033537
+      Data Tower Lights_6: -6691914226094105913
+      Data Tower Lights_7: 4298836745439404741
+      Data Tower Lights_8: -8124203507138439410
+      Data Tower Lights_9: 698634427733408084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
