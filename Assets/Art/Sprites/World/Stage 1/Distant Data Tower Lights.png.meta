@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 4d074df85d3424af3ae47fd56283af7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1052104351838983438
+    second: Distant Data Tower Lights_0
+  - first:
+      213: 6458481482289332011
+    second: Distant Data Tower Lights_1
+  - first:
+      213: 9059438551205324345
+    second: Distant Data Tower Lights_2
+  - first:
+      213: -5303370031627233170
+    second: Distant Data Tower Lights_3
+  - first:
+      213: 7487655248616867098
+    second: Distant Data Tower Lights_4
+  - first:
+      213: 4243332787267389706
+    second: Distant Data Tower Lights_5
+  - first:
+      213: -5184686383651287524
+    second: Distant Data Tower Lights_6
+  - first:
+      213: -352139521487886396
+    second: Distant Data Tower Lights_7
+  - first:
+      213: 305567233298304182
+    second: Distant Data Tower Lights_8
+  - first:
+      213: 5546973653935719701
+    second: Distant Data Tower Lights_9
+  - first:
+      213: -6020173322473842473
+    second: Distant Data Tower Lights_10
+  - first:
+      213: 1630263259056527686
+    second: Distant Data Tower Lights_11
+  - first:
+      213: 6964936084333571549
+    second: Distant Data Tower Lights_12
+  - first:
+      213: -8078297303986819070
+    second: Distant Data Tower Lights_13
+  - first:
+      213: -2155891155312898810
+    second: Distant Data Tower Lights_14
+  - first:
+      213: -2943832657377632645
+    second: Distant Data Tower Lights_15
+  - first:
+      213: 3805071446735470835
+    second: Distant Data Tower Lights_16
+  - first:
+      213: -2576039559218580037
+    second: Distant Data Tower Lights_17
+  - first:
+      213: -7051858668515465519
+    second: Distant Data Tower Lights_18
+  - first:
+      213: -3807691089787926587
+    second: Distant Data Tower Lights_19
+  - first:
+      213: -7817898923552392864
+    second: Distant Data Tower Lights_20
+  - first:
+      213: -8822497903727435987
+    second: Distant Data Tower Lights_21
+  - first:
+      213: -4893357674329128384
+    second: Distant Data Tower Lights_22
+  - first:
+      213: 5793139055459192301
+    second: Distant Data Tower Lights_23
+  - first:
+      213: 923578290496116478
+    second: Distant Data Tower Lights_24
+  - first:
+      213: 8347553276705778332
+    second: Distant Data Tower Lights_25
+  - first:
+      213: -682177699426738223
+    second: Distant Data Tower Lights_26
+  - first:
+      213: -5461954941841327694
+    second: Distant Data Tower Lights_27
+  - first:
+      213: -8977041954230857815
+    second: Distant Data Tower Lights_28
+  - first:
+      213: 1479203392210337529
+    second: Distant Data Tower Lights_29
+  - first:
+      213: -4864516124892354647
+    second: Distant Data Tower Lights_30
+  - first:
+      213: 4005891219835441765
+    second: Distant Data Tower Lights_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_0
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1380
+        width: 145
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05510e6553d99e00800000000000000
+      internalID: 1052104351838983438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_1
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1452
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f3b4c80b221a950800000000000000
+      internalID: 6458481482289332011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_2
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 557
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936a2150d5799bd70800000000000000
+      internalID: 9059438551205324345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_3
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 557
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6818600e05a666b0800000000000000
+      internalID: -5303370031627233170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_4
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 557
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15c56ef6ce79e760800000000000000
+      internalID: 7487655248616867098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_5
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 558
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0947d810b853ea30800000000000000
+      internalID: 4243332787267389706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_6
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 560
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e09a6243b4c08b0800000000000000
+      internalID: -5184686383651287524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_7
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 550
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7a65e88f2fc1bf0800000000000000
+      internalID: -352139521487886396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_8
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 562
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc8ebb97c79d3400800000000000000
+      internalID: 305567233298304182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_9
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 557
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5150a4d262fcafc40800000000000000
+      internalID: 5546973653935719701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_10
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 559
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8d9ab624c047ca0800000000000000
+      internalID: -6020173322473842473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 563
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6495f6eebcbdf9610800000000000000
+      internalID: 1630263259056527686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_12
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 562
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddda006877c68a060800000000000000
+      internalID: 6964936084333571549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_13
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 563
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200bed5176f14ef80800000000000000
+      internalID: -8078297303986819070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_14
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 546
+        width: 53
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d0b29aa6cb412e0800000000000000
+      internalID: -2155891155312898810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 535
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7edfc29bc76527d0800000000000000
+      internalID: -2943832657377632645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_16
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 537
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f046a712545ec430800000000000000
+      internalID: 3805071446735470835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_17
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 533
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb53c695ba1104cd0800000000000000
+      internalID: -2576039559218580037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_18
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 544
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d660e047e3c22e90800000000000000
+      internalID: -7051858668515465519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_19
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 535
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c745cab02d582bc0800000000000000
+      internalID: -3807691089787926587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_20
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 525
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06930cb995e318390800000000000000
+      internalID: -7817898923552392864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_21
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 524
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f92b076e0309580800000000000000
+      internalID: -8822497903727435987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_22
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 528
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0424eae0f1d471cb0800000000000000
+      internalID: -4893357674329128384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_23
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 506
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded461f074d556050800000000000000
+      internalID: 5793139055459192301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_24
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 490
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef69847df8531dc00800000000000000
+      internalID: 923578290496116478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_25
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 496
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a22b95a7778d370800000000000000
+      internalID: 8347553276705778332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_26
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 510
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfd9f72ffa6886f0800000000000000
+      internalID: -682177699426738223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_27
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 493
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9bb584bec3334b0800000000000000
+      internalID: -5461954941841327694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_28
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 485
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af8a40b7e32b6380800000000000000
+      internalID: -8977041954230857815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_29
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 496
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feff37e5af278410800000000000000
+      internalID: 1479203392210337529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_30
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 497
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7a1a39b54cd7cb0800000000000000
+      internalID: -4864516124892354647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Distant Data Tower Lights_31
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 460
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562d52f17d8c79730800000000000000
+      internalID: 4005891219835441765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Distant Data Tower Lights_0: 1052104351838983438
+      Distant Data Tower Lights_1: 6458481482289332011
+      Distant Data Tower Lights_10: -6020173322473842473
+      Distant Data Tower Lights_11: 1630263259056527686
+      Distant Data Tower Lights_12: 6964936084333571549
+      Distant Data Tower Lights_13: -8078297303986819070
+      Distant Data Tower Lights_14: -2155891155312898810
+      Distant Data Tower Lights_15: -2943832657377632645
+      Distant Data Tower Lights_16: 3805071446735470835
+      Distant Data Tower Lights_17: -2576039559218580037
+      Distant Data Tower Lights_18: -7051858668515465519
+      Distant Data Tower Lights_19: -3807691089787926587
+      Distant Data Tower Lights_2: 9059438551205324345
+      Distant Data Tower Lights_20: -7817898923552392864
+      Distant Data Tower Lights_21: -8822497903727435987
+      Distant Data Tower Lights_22: -4893357674329128384
+      Distant Data Tower Lights_23: 5793139055459192301
+      Distant Data Tower Lights_24: 923578290496116478
+      Distant Data Tower Lights_25: 8347553276705778332
+      Distant Data Tower Lights_26: -682177699426738223
+      Distant Data Tower Lights_27: -5461954941841327694
+      Distant Data Tower Lights_28: -8977041954230857815
+      Distant Data Tower Lights_29: 1479203392210337529
+      Distant Data Tower Lights_3: -5303370031627233170
+      Distant Data Tower Lights_30: -4864516124892354647
+      Distant Data Tower Lights_31: 4005891219835441765
+      Distant Data Tower Lights_4: 7487655248616867098
+      Distant Data Tower Lights_5: 4243332787267389706
+      Distant Data Tower Lights_6: -5184686383651287524
+      Distant Data Tower Lights_7: -352139521487886396
+      Distant Data Tower Lights_8: 305567233298304182
+      Distant Data Tower Lights_9: 5546973653935719701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
