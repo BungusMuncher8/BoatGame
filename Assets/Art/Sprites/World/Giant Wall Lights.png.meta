@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: ee68a019650ce47679526de7665cd247
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7607767720230502525
+    second: Giant Wall Lights_0
+  - first:
+      213: 6455625953201362935
+    second: Giant Wall Lights_1
+  - first:
+      213: 1514840699429416076
+    second: Giant Wall Lights_2
+  - first:
+      213: 3017845873777116475
+    second: Giant Wall Lights_3
+  - first:
+      213: 1125139651452302204
+    second: Giant Wall Lights_4
+  - first:
+      213: -3664266363566197683
+    second: Giant Wall Lights_5
+  - first:
+      213: -7923607361608612533
+    second: Giant Wall Lights_6
+  - first:
+      213: -647295084280814652
+    second: Giant Wall Lights_7
+  - first:
+      213: -2118697005011587343
+    second: Giant Wall Lights_8
+  - first:
+      213: -9099932859941599554
+    second: Giant Wall Lights_9
+  - first:
+      213: 7524157576806008436
+    second: Giant Wall Lights_10
+  - first:
+      213: 2330859714297413041
+    second: Giant Wall Lights_11
+  - first:
+      213: 5846624432435371853
+    second: Giant Wall Lights_12
+  - first:
+      213: 6386857932528829435
+    second: Giant Wall Lights_13
+  - first:
+      213: -6845033315099498313
+    second: Giant Wall Lights_14
+  - first:
+      213: 8203249990820238764
+    second: Giant Wall Lights_15
+  - first:
+      213: 2726120035125311677
+    second: Giant Wall Lights_16
+  - first:
+      213: 1785775543057836999
+    second: Giant Wall Lights_17
+  - first:
+      213: -1679217645357006410
+    second: Giant Wall Lights_18
+  - first:
+      213: 2165503781617064010
+    second: Giant Wall Lights_19
+  - first:
+      213: 514222151580219066
+    second: Giant Wall Lights_20
+  - first:
+      213: 3561931815664338755
+    second: Giant Wall Lights_21
+  - first:
+      213: 9144358271827382045
+    second: Giant Wall Lights_22
+  - first:
+      213: -1231742408371142426
+    second: Giant Wall Lights_23
+  - first:
+      213: -6780098390509889078
+    second: Giant Wall Lights_24
+  - first:
+      213: -5229781353487181829
+    second: Giant Wall Lights_25
+  - first:
+      213: -338405838866202257
+    second: Giant Wall Lights_26
+  - first:
+      213: -4216512202307007946
+    second: Giant Wall Lights_27
+  - first:
+      213: -2403349012631118428
+    second: Giant Wall Lights_28
+  - first:
+      213: -122955395488063792
+    second: Giant Wall Lights_29
+  - first:
+      213: -5052318798179583433
+    second: Giant Wall Lights_30
+  - first:
+      213: 5843156737031168859
+    second: Giant Wall Lights_31
+  - first:
+      213: 1630091804435929227
+    second: Giant Wall Lights_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Giant Wall Lights_0
+      rect:
+        serializedVersion: 2
+        x: 2467
+        y: 1594
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f3afde097cb6690800000000000000
+      internalID: -7607767720230502525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_1
+      rect:
+        serializedVersion: 2
+        x: 2431
+        y: 1576
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f71c5fd99df69950800000000000000
+      internalID: 6455625953201362935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_2
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1087
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c6bc4179bc50510800000000000000
+      internalID: 1514840699429416076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_3
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1077
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b350d5d35da81e920800000000000000
+      internalID: 3017845873777116475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_4
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1050
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73758f3d8c4d9f00800000000000000
+      internalID: 1125139651452302204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_5
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1041
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44793d0829e52dc0800000000000000
+      internalID: -3664266363566197683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_6
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 805
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4506afe511b90290800000000000000
+      internalID: -7923607361608612533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_7
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 811
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3e594ec885407f0800000000000000
+      internalID: -647295084280814652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_8
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 785
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fea99d9c40e892e0800000000000000
+      internalID: -2118697005011587343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_9
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 788
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6c643074b86b180800000000000000
+      internalID: -9099932859941599554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_10
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 645
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476069f837d2b6860800000000000000
+      internalID: 7524157576806008436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_11
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 649
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd37fb8f80e85020800000000000000
+      internalID: 2330859714297413041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_12
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 631
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f1e6ec1f1632150800000000000000
+      internalID: 5846624432435371853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_13
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 540
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3444b537da2a850800000000000000
+      internalID: 6386857932528829435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_14
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 545
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8a7c9677e8101a0800000000000000
+      internalID: -6845033315099498313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_15
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 473
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5119a676cc7d170800000000000000
+      internalID: 8203249990820238764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_16
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 478
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db838b47abf15d520800000000000000
+      internalID: 2726120035125311677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_17
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 423
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbea8c156958c810800000000000000
+      internalID: 1785775543057836999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_18
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 384
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b18debc27832b8e0800000000000000
+      internalID: -1679217645357006410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_19
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 385
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48dc0f473a6d0e10800000000000000
+      internalID: 2165503781617064010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_20
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 355
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab673988252e22700800000000000000
+      internalID: 514222151580219066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_21
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 335
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347c5da4d168e6130800000000000000
+      internalID: 3561931815664338755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_22
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f0d2b366947ee70800000000000000
+      internalID: 9144358271827382045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_23
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 321
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0014e3ec8f7eee0800000000000000
+      internalID: -1231742408371142426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_24
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 308
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9d573bf6048e1a0800000000000000
+      internalID: -6780098390509889078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_25
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 234
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf75f6c41951c67b0800000000000000
+      internalID: -5229781353487181829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_26
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 179
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f614678beadbd4bf0800000000000000
+      internalID: -338405838866202257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_27
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 123
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a0466fd70fb75c0800000000000000
+      internalID: -4216512202307007946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_28
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 130
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad16d67ec695aed0800000000000000
+      internalID: -2403349012631118428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_29
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 94
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de57b028bc2b4ef0800000000000000
+      internalID: -122955395488063792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_30
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 94
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a3a7642de82e9b0800000000000000
+      internalID: -5052318798179583433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_31
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 99
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b536cad0810171150800000000000000
+      internalID: 5843156737031168859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall Lights_32
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 103
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88ddaa0cdf3f9610800000000000000
+      internalID: 1630091804435929227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Giant Wall Lights_0: -7607767720230502525
+      Giant Wall Lights_1: 6455625953201362935
+      Giant Wall Lights_10: 7524157576806008436
+      Giant Wall Lights_11: 2330859714297413041
+      Giant Wall Lights_12: 5846624432435371853
+      Giant Wall Lights_13: 6386857932528829435
+      Giant Wall Lights_14: -6845033315099498313
+      Giant Wall Lights_15: 8203249990820238764
+      Giant Wall Lights_16: 2726120035125311677
+      Giant Wall Lights_17: 1785775543057836999
+      Giant Wall Lights_18: -1679217645357006410
+      Giant Wall Lights_19: 2165503781617064010
+      Giant Wall Lights_2: 1514840699429416076
+      Giant Wall Lights_20: 514222151580219066
+      Giant Wall Lights_21: 3561931815664338755
+      Giant Wall Lights_22: 9144358271827382045
+      Giant Wall Lights_23: -1231742408371142426
+      Giant Wall Lights_24: -6780098390509889078
+      Giant Wall Lights_25: -5229781353487181829
+      Giant Wall Lights_26: -338405838866202257
+      Giant Wall Lights_27: -4216512202307007946
+      Giant Wall Lights_28: -2403349012631118428
+      Giant Wall Lights_29: -122955395488063792
+      Giant Wall Lights_3: 3017845873777116475
+      Giant Wall Lights_30: -5052318798179583433
+      Giant Wall Lights_31: 5843156737031168859
+      Giant Wall Lights_32: 1630091804435929227
+      Giant Wall Lights_4: 1125139651452302204
+      Giant Wall Lights_5: -3664266363566197683
+      Giant Wall Lights_6: -7923607361608612533
+      Giant Wall Lights_7: -647295084280814652
+      Giant Wall Lights_8: -2118697005011587343
+      Giant Wall Lights_9: -9099932859941599554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

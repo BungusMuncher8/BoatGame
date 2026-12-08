@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 7bd411cfd618c453ea14b764f2f05d9e
+guid: aa19b03878d204686a81f79e3b6e10cb
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -8,6 +8,15 @@ TextureImporter:
   - first:
       213: 6340707860090901484
     second: Giant Wall_1
+  - first:
+      213: -888699849817596959
+    second: Giant Wall_2
+  - first:
+      213: -3560844588785975908
+    second: Giant Wall_3
+  - first:
+      213: -8430263045086320857
+    second: Giant Wall_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +84,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 4096
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -106,10 +115,10 @@ TextureImporter:
       name: Giant Wall_0
       rect:
         serializedVersion: 2
-        x: 1411
+        x: 159
         y: 0
-        width: 2685
-        height: 1651
+        width: 3937
+        height: 1649
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +137,8 @@ TextureImporter:
       name: Giant Wall_1
       rect:
         serializedVersion: 2
-        x: 3842
-        y: 1622
+        x: 2590
+        y: 1620
         width: 27
         height: 9
       alignment: 0
@@ -142,6 +151,72 @@ TextureImporter:
       bones: []
       spriteID: ce3de394438bef750800000000000000
       internalID: 6340707860090901484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 92
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebdda3f134baa3f0800000000000000
+      internalID: -888699849817596959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall_3
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 92
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d3a0176b6559ec0800000000000000
+      internalID: -3560844588785975908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant Wall_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 92
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727e68a0d60b10b80800000000000000
+      internalID: -8430263045086320857
       vertices: []
       indices: 
       edges: []
@@ -162,6 +237,9 @@ TextureImporter:
     nameFileIdTable:
       Giant Wall_0: 6116380576410050348
       Giant Wall_1: 6340707860090901484
+      Giant Wall_2: -888699849817596959
+      Giant Wall_3: -3560844588785975908
+      Giant Wall_4: -8430263045086320857
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
