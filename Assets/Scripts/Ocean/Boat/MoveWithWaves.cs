@@ -27,20 +27,14 @@ public class MoveWithWaves : MonoBehaviour
 
     void Update()
     {
-        //if (speed.knots < 15)
-        // {
-        // Use the continuous wave phase from WaveDeformer
         float waveValue = Mathf.Sin(transform.position.x * wave.frequency + wave.waveTime);
         y = waveValue * wave.amplitude;
 
-        // Move boat vertically
         transform.position = new Vector2(transform.position.x, y + yOffset);
 
-        // Rotate boat based on wave tilt
         Quaternion rot = Quaternion.Euler(0, 0, y * rotationPower + rotationOffset);
         transform.rotation = Quaternion.Slerp(transform.rotation, rot, Time.deltaTime * 2);
 
-        // Spray detection
         if (hasSpray)
         {
             float verticalSpeed = y - lastY;
