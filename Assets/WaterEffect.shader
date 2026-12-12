@@ -1,22 +1,21 @@
-
 Shader "Custom/WaterEffectFixed"
 {
     Properties
     {
-        _Tint ("Tint Color", Color) = (0.4,0.25,0.1,0.6)
+        _MainTex ("Texture", 2D) = "white" {}
+        _Strength ("Strength", Range(0,1)) = 0.6
+        _Tint ("Tint", Color) = (0.4,0.25,0.1,1)
     }
 
     SubShader
     {
-        Tags { "Queue"="Overlay" "RenderType"="Transparent" }
+        Tags { "Queue"="Overlay" }
 
         Pass
         {
             ZTest Always
             ZWrite Off
             Cull Off
-
-            Blend SrcAlpha OneMinusSrcAlpha
 
             Stencil
             {
@@ -29,15 +28,19 @@ Shader "Custom/WaterEffectFixed"
             #pragma fragment frag
             #include "UnityCG.cginc"
 
+            sampler2D _MainTex;
+            float _Strength;
             float4 _Tint;
 
             struct appdata
             {
                 float4 vertex : POSITION;
+                float2 uv : TEXCOORD0;
             };
 
             struct v2f
             {
+                float2 uv : TEXCOORD0;
                 float4 pos : SV_POSITION;
             };
 
@@ -45,12 +48,13 @@ Shader "Custom/WaterEffectFixed"
             {
                 v2f o;
                 o.pos = UnityObjectToClipPos(v.vertex);
+                o.uv = v.uv;
                 return o;
             }
 
             fixed4 frag(v2f i) : SV_Target
             {
-                return _Tint;
+                return fixed4(_Tint.rgb, 1);
             }
             ENDCG
         }
