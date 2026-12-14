@@ -43,7 +43,8 @@ Material:
     m_Floats:
     - _EnableExternalAlpha: 0
     m_Colors:
-    - _Color: {r: 0.6784888, g: 0.72858447, b: 0.745283, a: 1}
+    - _Color: {r: 0.28986484, g: 0.39, b: 0.36891893, a: 1}
     - _Flip: {r: 1, g: 1, b: 1, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
