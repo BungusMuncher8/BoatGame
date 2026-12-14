@@ -41,7 +41,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _DistortionPixels: 2
     - _EnableExternalAlpha: 0
+    - _Frequency: 25
+    - _Speed: 1
     - _Strength: 1
     m_Colors:
     - _Color: {r: 1, g: 0, b: 0.86423874, a: 1}
