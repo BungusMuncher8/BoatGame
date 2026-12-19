@@ -47,6 +47,6 @@ Material:
     - _Color: {r: 1, g: 0, b: 0.86423874, a: 1}
     - _Flip: {r: 1, g: 1, b: 1, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Tint: {r: 0.23445919, g: 0.333, b: 0.3160102, a: 1}
+    - _Tint: {r: 0.2103529, g: 0.29799995, b: 0.2839764, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
