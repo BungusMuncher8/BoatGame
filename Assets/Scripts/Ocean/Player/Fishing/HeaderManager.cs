@@ -9,8 +9,8 @@ public class HeaderManager : MonoBehaviour
 
    [Header("Settings")]
    [SerializeField] private float rotationSpeed; 
-   [SerializeField] private int lookOffsetdown;
-   [SerializeField] private int lookOffsetup;
+   [SerializeField] private int lookAngle;
+  
 
    private SpriteRenderer headSprite;
 
@@ -43,8 +43,8 @@ public class HeaderManager : MonoBehaviour
 
     private void RotateHead(float input)
     {
-        Quaternion quatUp = Quaternion.Euler(0, 0, (harpManager.lookAngle - lookOffsetup)  * -player.localScale.x / -(Mathf.Abs(player.localScale.x)));
-        Quaternion quatDown = Quaternion.Euler(0, 0, -(harpManager.lookAngle - lookOffsetdown)  * -player.localScale.x/-(Mathf.Abs(player.localScale.x)));
+        Quaternion quatUp = Quaternion.Euler(0, 0, lookAngle   * -player.localScale.x / -(Mathf.Abs(player.localScale.x)));
+        Quaternion quatDown = Quaternion.Euler(0, 0, -lookAngle   * -player.localScale.x/-(Mathf.Abs(player.localScale.x)));
         if(input > 0)
         {
             head.transform.rotation = Quaternion.RotateTowards(head.transform.rotation, quatUp, Time.deltaTime * rotationSpeed);
