@@ -22,6 +22,8 @@ public class HarpoonGun2 : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private int power;
     [SerializeField] private float lineLength;
+    [SerializeField, Range(-90f, 90f)]
+    private float fireAngle = 0f;
     public int lookAngle;
     public float rotSpeed;
     public KeyCode inputKey;
@@ -130,20 +132,25 @@ public class HarpoonGun2 : MonoBehaviour
         harpHead.transform.parent = player.transform.parent;
 
         //player.GetComponent<PlayerMove>().Recoil();
-       // player.GetComponent<PlayerMove>().freeze = true;
+        // player.GetComponent<PlayerMove>().freeze = true;
 
 
         // if (player.GetComponent<Animator>().GetBool("isFacingRight"))
         // {
-        Vector2 direction = harpHead.transform.position - this.direction.position;
-            harpHead.GetComponent<Rigidbody2D>().AddForce(direction * power, ForceMode2D.Impulse);
-            harpHead.GetComponent<Rigidbody2D>().AddForce(new Vector2(player.GetComponent<Rigidbody2D>().linearVelocity.x,0), ForceMode2D.Impulse);
-       // }
-       // else
+        float facing = Mathf.Sign(player.transform.localScale.x);
+
+        Vector2 gunForward = harpoon.transform.right * facing;
+        Vector2 direction = Quaternion.Euler(0f, 0f, fireAngle * facing)
+                            * gunForward;
+
+        harpHead.GetComponent<Rigidbody2D>()
+            .AddForce(direction * power, ForceMode2D.Impulse);
+        // }
+        // else
         //{
-         //   harpHead.GetComponent<Rigidbody2D>().AddForce((-harpoon.transform.right * power), ForceMode2D.Impulse);
-         //   harpHead.GetComponent<Rigidbody2D>().AddForce(new Vector2(player.GetComponent<Rigidbody2D>().velocity.x, 0), ForceMode2D.Impulse);
-       // }
+        //   harpHead.GetComponent<Rigidbody2D>().AddForce((-harpoon.transform.right * power), ForceMode2D.Impulse);
+        //   harpHead.GetComponent<Rigidbody2D>().AddForce(new Vector2(player.GetComponent<Rigidbody2D>().velocity.x, 0), ForceMode2D.Impulse);
+        // }
     }
 
     public IEnumerator Reel()

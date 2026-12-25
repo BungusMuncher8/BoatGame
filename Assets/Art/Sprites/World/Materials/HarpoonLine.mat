@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: WaterLine
+  m_Name: HarpoonLine
   m_Shader: {fileID: 10755, guid: 0000000000000000f000000000000000, type: 0}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -30,6 +30,6 @@ Material:
     m_Ints: []
     m_Floats: []
     m_Colors:
-    - _Color: {r: 0.6009701, g: 0.6886792, b: 0.68070567, a: 1}
+    - _Color: {r: 0.5019608, g: 0.5176471, b: 0.5254902, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
