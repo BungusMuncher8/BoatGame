@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: e2f00b901ff11fb40818902c405e1cca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4485463930777521356
+    second: City Roadway Background Pillars_0
+  - first:
+      213: 5805246600505420946
+    second: City Roadway Background Pillars_1
+  - first:
+      213: 4869609481411174569
+    second: City Roadway Background Pillars_2
+  - first:
+      213: -3112415876719623800
+    second: City Roadway Background Pillars_3
+  - first:
+      213: -3369815641415113610
+    second: City Roadway Background Pillars_4
+  - first:
+      213: 1251818272062225191
+    second: City Roadway Background Pillars_5
+  - first:
+      213: -9196357318374633611
+    second: City Roadway Background Pillars_6
+  - first:
+      213: 2973287838966310788
+    second: City Roadway Background Pillars_7
+  - first:
+      213: 4210896520108224946
+    second: City Roadway Background Pillars_8
+  - first:
+      213: 3119495867684117275
+    second: City Roadway Background Pillars_9
+  - first:
+      213: -2073483996252475472
+    second: City Roadway Background Pillars_10
+  - first:
+      213: 1274097691406211734
+    second: City Roadway Background Pillars_11
+  - first:
+      213: 6693712278775494598
+    second: City Roadway Background Pillars_12
+  - first:
+      213: 8332076867204265745
+    second: City Roadway Background Pillars_13
+  - first:
+      213: -1892619200105387132
+    second: City Roadway Background Pillars_14
+  - first:
+      213: -277516407951765155
+    second: City Roadway Background Pillars_15
+  - first:
+      213: -5115795751054306779
+    second: City Roadway Background Pillars_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_0
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1206
+        width: 138
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc42d61ea19f3e30800000000000000
+      internalID: 4485463930777521356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_1
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1
+        width: 207
+        height: 1230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c6ba09601609050800000000000000
+      internalID: 5805246600505420946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_2
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1
+        width: 277
+        height: 1229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a02366e504549340800000000000000
+      internalID: 4869609481411174569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_3
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 1
+        width: 311
+        height: 1230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88147da104a7ec4d0800000000000000
+      internalID: -3112415876719623800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_4
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1081
+        width: 24
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674a5e637820c31d0800000000000000
+      internalID: -3369815641415113610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_5
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1161
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bbc95061a5f5110800000000000000
+      internalID: 1251818272062225191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_6
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1154
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f47ba4eb9ff5080800000000000000
+      internalID: -9196357318374633611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_7
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1090
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4876390598d334920800000000000000
+      internalID: 2973287838966310788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_8
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1072
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1baf2231c107a30800000000000000
+      internalID: 4210896520108224946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_9
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1056
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b5c9fb6fcaa4b20800000000000000
+      internalID: 3119495867684117275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_10
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1069
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfe9eb8a418933e0800000000000000
+      internalID: -2073483996252475472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_11
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1065
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a996199118ea110800000000000000
+      internalID: 1274097691406211734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_12
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1059
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7751d4ad7d4ec50800000000000000
+      internalID: 6693712278775494598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_13
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 1061
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117b5f6f3cb71a370800000000000000
+      internalID: 8332076867204265745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_14
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1048
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b62a27dd01cb5e0800000000000000
+      internalID: -1892619200105387132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_15
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 968
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5151bc1c40162cf0800000000000000
+      internalID: -277516407951765155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: City Roadway Background Pillars_16
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 905
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52294fa7eda0109b0800000000000000
+      internalID: -5115795751054306779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      City Roadway Background Pillars_0: 4485463930777521356
+      City Roadway Background Pillars_1: 5805246600505420946
+      City Roadway Background Pillars_10: -2073483996252475472
+      City Roadway Background Pillars_11: 1274097691406211734
+      City Roadway Background Pillars_12: 6693712278775494598
+      City Roadway Background Pillars_13: 8332076867204265745
+      City Roadway Background Pillars_14: -1892619200105387132
+      City Roadway Background Pillars_15: -277516407951765155
+      City Roadway Background Pillars_16: -5115795751054306779
+      City Roadway Background Pillars_2: 4869609481411174569
+      City Roadway Background Pillars_3: -3112415876719623800
+      City Roadway Background Pillars_4: -3369815641415113610
+      City Roadway Background Pillars_5: 1251818272062225191
+      City Roadway Background Pillars_6: -9196357318374633611
+      City Roadway Background Pillars_7: 2973287838966310788
+      City Roadway Background Pillars_8: 4210896520108224946
+      City Roadway Background Pillars_9: 3119495867684117275
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
