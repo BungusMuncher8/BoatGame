@@ -8,6 +8,7 @@ public class BodyManager : MonoBehaviour
    [SerializeField] private HarpoonGun2 harpManager;
    [SerializeField] private Transform player;
    public bool prepared;
+   public bool harpoonFacingUp;
 
    [Header("Settings")]
    [SerializeField] private float rotationSpeed; 
@@ -29,6 +30,7 @@ public class BodyManager : MonoBehaviour
    {
      float verticalInput = Input.GetAxisRaw("Vertical");
      bool moving = player.GetComponent<Animator>().GetFloat("Speed") > 0.1f;
+      CheckHarpRotation();
      if(!moveManager.isMoving && harpManager.isFishing && !moving)
      {
         headSprite.enabled = true;
@@ -40,17 +42,28 @@ public class BodyManager : MonoBehaviour
      }else {
         headSprite.enabled = false;
         armSprite.enabled = false;
-        prepared = false;
+        
         //ResetHead();
      }
 
      if(!harpManager.isFishing)
      {
         ResetHead();
+        ResetArm();
      }
    }
 
 
+   private void CheckHarpRotation()
+   {
+      if(harpoonFacingUp)
+      {
+         arm.GetComponent<Animator>().SetBool("Up", true);
+      }else
+      {
+         arm.GetComponent<Animator>().SetBool("Up", false);
+      }
+   }
     private void RotateHead(float input)
     {
         Quaternion quatUp = Quaternion.Euler(0, 0, lookAngle   * -player.localScale.x / -(Mathf.Abs(player.localScale.x)));
@@ -74,7 +87,17 @@ public class BodyManager : MonoBehaviour
         head.transform.rotation = Quaternion.identity;
         headSprite.sortingLayerName = playerSprite.sortingLayerName;
         headSprite.sortingOrder = playerSprite.sortingOrder+1;
-        armSprite.sortingLayerName = playerSprite.sortingLayerName;
-        armSprite.sortingOrder = playerSprite.sortingOrder+1;
+        
+   }
+   private void ResetArm()
+   {
+      var playerSprite = player.GetComponent<SpriteRenderer>();
+      prepared = false;
+      armSprite.sortingLayerName = playerSprite.sortingLayerName;
+      armSprite.sortingOrder = playerSprite.sortingOrder+1;
+   }
+   public void Fire()
+   {
+      arm.GetComponent<Animator>().SetTrigger("Fire");
    }
 }

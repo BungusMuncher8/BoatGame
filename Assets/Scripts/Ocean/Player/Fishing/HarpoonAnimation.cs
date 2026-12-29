@@ -12,7 +12,7 @@ public class HarpoonAnimation : MonoBehaviour
     }
     public void Fire()
     {
-        harpoon.Fire();
+       this.GetComponent<Animator>().SetTrigger("Fire");
     }
 }
 

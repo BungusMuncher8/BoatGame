@@ -131,6 +131,9 @@ public class HarpoonGun2 : MonoBehaviour
         canFire = false;
         harpHead.transform.parent = player.transform.parent;
 
+        player.GetComponent<BodyManager>().Fire();
+        harpoon.GetComponent<HarpoonAnimation>().Fire();
+
         //player.GetComponent<PlayerMove>().Recoil();
         // player.GetComponent<PlayerMove>().freeze = true;
 
@@ -140,11 +143,9 @@ public class HarpoonGun2 : MonoBehaviour
         float facing = Mathf.Sign(player.transform.localScale.x);
 
         Vector2 gunForward = harpoon.transform.right * facing;
-        Vector2 direction = Quaternion.Euler(0f, 0f, fireAngle * facing)
-                            * gunForward;
+        Vector2 direction = Quaternion.Euler(0f, 0f, fireAngle * facing)* gunForward;
 
-        harpHead.GetComponent<Rigidbody2D>()
-            .AddForce(direction * power, ForceMode2D.Impulse);
+        harpHead.GetComponent<Rigidbody2D>().AddForce(direction * power, ForceMode2D.Impulse);
         // }
         // else
         //{
@@ -238,6 +239,15 @@ public class HarpoonGun2 : MonoBehaviour
         if (vert < 0)
         {
             harpoon.transform.rotation = Quaternion.RotateTowards(harpoon.transform.rotation, quatDown, Time.deltaTime * rotSpeed);
+        }
+        Debug.Log(harpoon.transform.rotation.eulerAngles);
+        Vector3 harpRotation = harpoon.transform.rotation.eulerAngles;
+        if(harpRotation.z >= 0 && harpRotation.z <=90)
+        {
+            player.GetComponent<BodyManager>().harpoonFacingUp = false;
+        }else if (harpRotation.z <= 360 && harpRotation.z >=280)
+        {
+            player.GetComponent<BodyManager>().harpoonFacingUp = true;
         }
     }
 
