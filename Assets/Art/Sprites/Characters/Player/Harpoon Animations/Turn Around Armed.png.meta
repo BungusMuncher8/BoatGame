@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 81e049c0e4a454569955b68c583353f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7725037670283655778
+    second: Turn Around Armed_0
+  - first:
+      213: -6599222555691502081
+    second: Turn Around Armed_1
+  - first:
+      213: -2170174674601289981
+    second: Turn Around Armed_2
+  - first:
+      213: -1707455646646135938
+    second: Turn Around Armed_3
+  - first:
+      213: -7204348343711423327
+    second: Turn Around Armed_4
+  - first:
+      213: 472164609679586426
+    second: Turn Around Armed_5
+  - first:
+      213: -3308649540417755731
+    second: Turn Around Armed_6
+  - first:
+      213: 9109636487550266308
+    second: Turn Around Armed_7
+  - first:
+      213: -2957080032806225261
+    second: Turn Around Armed_8
+  - first:
+      213: 6809728167355262820
+    second: Turn Around Armed_9
+  - first:
+      213: -782160413470738111
+    second: Turn Around Armed_10
+  - first:
+      213: -1326700062401757767
+    second: Turn Around Armed_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Turn Around Armed_0
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1164
+        width: 621
+        height: 851
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e954b3afa272bc490800000000000000
+      internalID: -7725037670283655778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_1
+      rect:
+        serializedVersion: 2
+        x: 2766
+        y: 1164
+        width: 435
+        height: 828
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5334ebc0ada64a0800000000000000
+      internalID: -6599222555691502081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_2
+      rect:
+        serializedVersion: 2
+        x: 4688
+        y: 1167
+        width: 277
+        height: 810
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30757dba1adf1e1e0800000000000000
+      internalID: -2170174674601289981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_3
+      rect:
+        serializedVersion: 2
+        x: 5164
+        y: 1886
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e731ce7c226ed48e0800000000000000
+      internalID: -1707455646646135938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_4
+      rect:
+        serializedVersion: 2
+        x: 3320
+        y: 1700
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a428e60a53050c90800000000000000
+      internalID: -7204348343711423327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_5
+      rect:
+        serializedVersion: 2
+        x: 3623
+        y: 1665
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74767bf5377d8600800000000000000
+      internalID: 472164609679586426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_6
+      rect:
+        serializedVersion: 2
+        x: 2765
+        y: 1436
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5e321e5c05512d0800000000000000
+      internalID: -3308649540417755731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_7
+      rect:
+        serializedVersion: 2
+        x: 4898
+        y: 1163
+        width: 58
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbee59de1eeb6e70800000000000000
+      internalID: 9109636487550266308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_8
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 87
+        width: 443
+        height: 821
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a3f20a06756f6d0800000000000000
+      internalID: -2957080032806225261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_9
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 800
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467ae2050b3018e50800000000000000
+      internalID: 6809728167355262820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_10
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 87
+        width: 619
+        height: 830
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14934bd7f353525f0800000000000000
+      internalID: -782160413470738111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Turn Around Armed_11
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 540
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdfd09825d969de0800000000000000
+      internalID: -1326700062401757767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Turn Around Armed_0: -7725037670283655778
+      Turn Around Armed_1: -6599222555691502081
+      Turn Around Armed_10: -782160413470738111
+      Turn Around Armed_11: -1326700062401757767
+      Turn Around Armed_2: -2170174674601289981
+      Turn Around Armed_3: -1707455646646135938
+      Turn Around Armed_4: -7204348343711423327
+      Turn Around Armed_5: 472164609679586426
+      Turn Around Armed_6: -3308649540417755731
+      Turn Around Armed_7: 9109636487550266308
+      Turn Around Armed_8: -2957080032806225261
+      Turn Around Armed_9: 6809728167355262820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
