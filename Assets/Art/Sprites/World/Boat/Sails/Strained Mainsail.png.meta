@@ -124,12 +124,12 @@ TextureImporter:
       name: Strained Mainsail_0
       rect:
         serializedVersion: 2
-        x: 54
-        y: 4470
-        width: 493
-        height: 1096
+        x: 0
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -146,12 +146,12 @@ TextureImporter:
       name: Strained Mainsail_1
       rect:
         serializedVersion: 2
-        x: 1156
-        y: 4449
-        width: 467
-        height: 1094
+        x: 1080
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -168,12 +168,12 @@ TextureImporter:
       name: Strained Mainsail_2
       rect:
         serializedVersion: 2
-        x: 2250
-        y: 4463
-        width: 464
-        height: 1095
+        x: 2160
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -190,12 +190,12 @@ TextureImporter:
       name: Strained Mainsail_3
       rect:
         serializedVersion: 2
-        x: 73
-        y: 2545
-        width: 480
-        height: 1057
+        x: 0
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -212,12 +212,12 @@ TextureImporter:
       name: Strained Mainsail_4
       rect:
         serializedVersion: 2
-        x: 1125
-        y: 2538
-        width: 496
-        height: 1077
+        x: 1080
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -234,12 +234,12 @@ TextureImporter:
       name: Strained Mainsail_5
       rect:
         serializedVersion: 2
-        x: 2235
-        y: 2550
-        width: 482
-        height: 1091
+        x: 2160
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,12 +256,12 @@ TextureImporter:
       name: Strained Mainsail_6
       rect:
         serializedVersion: 2
-        x: 86
-        y: 620
-        width: 460
-        height: 1094
+        x: 0
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,12 +278,12 @@ TextureImporter:
       name: Strained Mainsail_7
       rect:
         serializedVersion: 2
-        x: 1156
-        y: 612
-        width: 466
-        height: 1124
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -300,7 +300,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fbc0f474f2bb04fd890ff4e928172813
     internalID: 0
     vertices: []
     indices: 
@@ -308,7 +308,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Strained Mainsail_0: 6178792090975813883
       Strained Mainsail_1: 2730640935540613072

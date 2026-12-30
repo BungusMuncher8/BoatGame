@@ -102,14 +102,14 @@ public class Albatross : MonoBehaviour
 
     private void Flying()
     {
-        float speedDiffrence = Mathf.Abs(speed - boat.currentSpeed);
+        float speedDiffrence = Mathf.Abs(speed - boat.knots);
         float camEdge = (cam.GetComponent<CamSizeManager>().worldWidth / 2) + 10;
         float worldHeight = cam.GetComponent<CamSizeManager>().worldHeight - cam.transform.position.y;
 
         float yOffset = Mathf.Sin(Time.time);
        
         // flying to the right
-        if ( speed> boat.currentSpeed)
+        if ( speed> boat.knots)
         {
             if (isGliding) 
             {

@@ -1,11 +1,21 @@
+
 using System.Collections;
 using UnityEngine;
 
 public class SpeedManager : MonoBehaviour
 {
     [Header("Boat Speed")]
-    public float currentSpeed;
+    public float knots;
     public FishEngineReal engine;
+
+    [Header("Acceleration")]
+    [SerializeField] private float accelerationRate = 2f;
+    [SerializeField] private float decelerationRate = 3f;
+
+    private float targetSpeed;
+
+    [Header("Sails")]
+    [SerializeField] private SailController sailController;
 
     [Header("Earwig")]
     [SerializeField] private GameObject earwig;
@@ -30,8 +40,25 @@ public class SpeedManager : MonoBehaviour
 
     private void CalculateSpeed()
     {
-        // Pull speed directly from engine
-        currentSpeed = engine.knots;
+        // Calculate target speed from engine and sails
+        float engineSpeed = engine != null ? engine.engineKnots : 0f;
+
+        float sailBonus = sailController != null
+            ? sailController.SpeedBonusKnots
+            : 0f;
+
+        targetSpeed = engineSpeed + sailBonus;
+
+        // Gradually approach target speed
+        float rate = targetSpeed > knots
+            ? accelerationRate
+            : decelerationRate;
+
+        knots = Mathf.MoveTowards(
+            knots,
+            targetSpeed,
+            rate * Time.deltaTime
+        );
     }
 
     private void EarwigSpawn()
@@ -40,7 +67,6 @@ public class SpeedManager : MonoBehaviour
         earwig.transform.position = spawnPos.position;
         earwigSpawned = true;
     }
-
 
     private IEnumerator EarwigWait()
     {
@@ -53,12 +79,13 @@ public class SpeedManager : MonoBehaviour
         while (true)
         {
             var earwigScript = earwig.GetComponent<Earwiggy>();
-            float speedDifference = Mathf.Abs(currentSpeed - earwigSpeed);
+            float speedDifference = Mathf.Abs(knots - earwigSpeed);
+
             if (earwigScript.isSwiming)
             {
 
             }
-            else if (currentSpeed < earwigSpeed)
+            else if (knots < earwigSpeed)
             {
                 // Earwig catches up
                 earwigDistance = Mathf.MoveTowards(
@@ -80,10 +107,10 @@ public class SpeedManager : MonoBehaviour
                         Time.deltaTime * speedDifference * 3
                     );
                 }
-                
+
                 if (earwigDistance < attackDistance && !earwigScript.hasAttack)
                 {
-                   earwigScript.EarwigAttack();
+                    earwigScript.EarwigAttack();
                 }
             }
             else
@@ -118,12 +145,10 @@ public class SpeedManager : MonoBehaviour
     public void Restart()
     {
         StopAllCoroutines();
-        earwig.SetActive(false );
+        earwig.SetActive(false);
         earwig.transform.position = spawnPos.position;
         earwigDistance = maxEarwigDistance;
         earwigSpawned = false;
         StartCoroutine(EarwigWait());
-        
-
     }
 }

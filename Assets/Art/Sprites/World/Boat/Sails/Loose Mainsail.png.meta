@@ -142,12 +142,12 @@ TextureImporter:
       name: Loose Mainsail_0
       rect:
         serializedVersion: 2
-        x: 43
-        y: 4456
-        width: 490
-        height: 1112
+        x: 0
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -164,12 +164,12 @@ TextureImporter:
       name: Loose Mainsail_1
       rect:
         serializedVersion: 2
-        x: 1105
-        y: 4453
-        width: 647
-        height: 1120
+        x: 1080
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,12 +186,12 @@ TextureImporter:
       name: Loose Mainsail_2
       rect:
         serializedVersion: 2
-        x: 2206
-        y: 4598
-        width: 14
-        height: 9
+        x: 2160
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -208,12 +208,12 @@ TextureImporter:
       name: Loose Mainsail_3
       rect:
         serializedVersion: 2
-        x: 2207
-        y: 4461
-        width: 518
-        height: 1106
+        x: 0
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -230,12 +230,12 @@ TextureImporter:
       name: Loose Mainsail_4
       rect:
         serializedVersion: 2
-        x: 47
-        y: 2536
-        width: 518
-        height: 1111
+        x: 1080
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -252,12 +252,12 @@ TextureImporter:
       name: Loose Mainsail_5
       rect:
         serializedVersion: 2
-        x: 1127
-        y: 2518
-        width: 513
-        height: 1129
+        x: 2160
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -274,12 +274,12 @@ TextureImporter:
       name: Loose Mainsail_6
       rect:
         serializedVersion: 2
-        x: 2197
-        y: 2541
-        width: 511
-        height: 1106
+        x: 0
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -296,12 +296,12 @@ TextureImporter:
       name: Loose Mainsail_7
       rect:
         serializedVersion: 2
-        x: 2700
-        y: 3548
-        width: 10
-        height: 9
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -314,143 +314,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Loose Mainsail_8
-      rect:
-        serializedVersion: 2
-        x: 2196
-        y: 2685
-        width: 20
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 106e146122a05ad80800000000000000
-      internalID: -8240168801685871103
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Mainsail_9
-      rect:
-        serializedVersion: 2
-        x: 977
-        y: 2562
-        width: 13
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2f265edcb34e8bd00800000000000000
-      internalID: 988791063716389618
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Mainsail_10
-      rect:
-        serializedVersion: 2
-        x: 993
-        y: 2545
-        width: 10
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c538e0c31d29a6140800000000000000
-      internalID: 4713741387350049628
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Mainsail_11
-      rect:
-        serializedVersion: 2
-        x: 37
-        y: 717
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 460683346b2dcb2f0800000000000000
-      internalID: -955657340655738780
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Mainsail_12
-      rect:
-        serializedVersion: 2
-        x: 41
-        y: 621
-        width: 494
-        height: 1106
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7e2814c847466ec30800000000000000
-      internalID: 4388305338651214567
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Mainsail_13
-      rect:
-        serializedVersion: 2
-        x: 1127
-        y: 621
-        width: 498
-        height: 1106
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aeff38aea802deee0800000000000000
-      internalID: -1230291342190182422
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9d7385a3e2830474a868ca3c3cfee31d
     internalID: 0
     vertices: []
     indices: 
@@ -458,22 +326,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Loose Mainsail_0: -6908136180715964820
       Loose Mainsail_1: 224296775388728054
-      Loose Mainsail_10: 4713741387350049628
-      Loose Mainsail_11: -955657340655738780
-      Loose Mainsail_12: 4388305338651214567
-      Loose Mainsail_13: -1230291342190182422
       Loose Mainsail_2: -1263140027937491388
       Loose Mainsail_3: 1414427631771324542
       Loose Mainsail_4: 2428612083536071893
       Loose Mainsail_5: 6725495023350777237
       Loose Mainsail_6: -3910486856036496464
       Loose Mainsail_7: 2794869535113705737
-      Loose Mainsail_8: -8240168801685871103
-      Loose Mainsail_9: 988791063716389618
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -148,12 +148,12 @@ TextureImporter:
       name: Torn Jib_0
       rect:
         serializedVersion: 2
-        x: 631
-        y: 4993
-        width: 102
-        height: 84
+        x: 0
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -170,12 +170,12 @@ TextureImporter:
       name: Torn Jib_1
       rect:
         serializedVersion: 2
-        x: 1702
-        y: 4989
-        width: 116
-        height: 85
+        x: 1080
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -192,12 +192,12 @@ TextureImporter:
       name: Torn Jib_2
       rect:
         serializedVersion: 2
-        x: 2774
-        y: 4985
-        width: 121
-        height: 89
+        x: 2160
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -214,12 +214,12 @@ TextureImporter:
       name: Torn Jib_3
       rect:
         serializedVersion: 2
-        x: 658
-        y: 4596
-        width: 243
-        height: 288
+        x: 0
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -236,12 +236,12 @@ TextureImporter:
       name: Torn Jib_4
       rect:
         serializedVersion: 2
-        x: 1732
-        y: 4593
-        width: 248
-        height: 279
+        x: 1080
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -258,12 +258,12 @@ TextureImporter:
       name: Torn Jib_5
       rect:
         serializedVersion: 2
-        x: 2835
-        y: 4590
-        width: 214
-        height: 275
+        x: 2160
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -280,12 +280,12 @@ TextureImporter:
       name: Torn Jib_6
       rect:
         serializedVersion: 2
-        x: 627
-        y: 3063
-        width: 115
-        height: 87
+        x: 0
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -302,12 +302,12 @@ TextureImporter:
       name: Torn Jib_7
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 3060
-        width: 120
-        height: 90
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -320,187 +320,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Torn Jib_8
-      rect:
-        serializedVersion: 2
-        x: 2786
-        y: 3056
-        width: 110
-        height: 100
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2cb102e5384d53d0800000000000000
-      internalID: -3216335162610435029
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_9
-      rect:
-        serializedVersion: 2
-        x: 667
-        y: 2652
-        width: 215
-        height: 299
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e0892d8cca847c970800000000000000
-      internalID: 8775062305895520270
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_10
-      rect:
-        serializedVersion: 2
-        x: 1752
-        y: 2662
-        width: 219
-        height: 297
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f754ae15500d2af0800000000000000
-      internalID: -419678824689281040
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_11
-      rect:
-        serializedVersion: 2
-        x: 2820
-        y: 2662
-        width: 232
-        height: 296
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c11a243a6cf905230800000000000000
-      internalID: 3625573375524643100
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_12
-      rect:
-        serializedVersion: 2
-        x: 624
-        y: 1140
-        width: 119
-        height: 94
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 210863a5c01464850800000000000000
-      internalID: 6360843045016338450
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_13
-      rect:
-        serializedVersion: 2
-        x: 1710
-        y: 1146
-        width: 103
-        height: 79
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5192215cf1ab039c0800000000000000
-      internalID: -3949452227590870763
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_14
-      rect:
-        serializedVersion: 2
-        x: 670
-        y: 765
-        width: 221
-        height: 275
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6c7324ac7e230ed40800000000000000
-      internalID: 5611541106815809478
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Torn Jib_15
-      rect:
-        serializedVersion: 2
-        x: 1753
-        y: 764
-        width: 225
-        height: 281
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 03759997f8d1a3870800000000000000
-      internalID: 8663269335258191664
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f52ec5ad8b71141d59a7739969dffc75
     internalID: 0
     vertices: []
     indices: 
@@ -508,24 +332,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Torn Jib_0: -1490783179429289449
       Torn Jib_1: -1231731554286948654
-      Torn Jib_10: -419678824689281040
-      Torn Jib_11: 3625573375524643100
-      Torn Jib_12: 6360843045016338450
-      Torn Jib_13: -3949452227590870763
-      Torn Jib_14: 5611541106815809478
-      Torn Jib_15: 8663269335258191664
       Torn Jib_2: -2979661953003921546
       Torn Jib_3: 8319983816373079511
       Torn Jib_4: -7414825877945713364
       Torn Jib_5: -5109706687481916600
       Torn Jib_6: -4800160543137026246
       Torn Jib_7: -7332099088306627355
-      Torn Jib_8: -3216335162610435029
-      Torn Jib_9: 8775062305895520270
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

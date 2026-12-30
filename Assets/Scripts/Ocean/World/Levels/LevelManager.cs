@@ -33,7 +33,7 @@ public class LevelManager : MonoBehaviour
 
     private void MoveTowardsLevel()
     {
-         levelDistance = Mathf.MoveTowards(levelDistance, 0f, Time.deltaTime* speed.currentSpeed);
+         levelDistance = Mathf.MoveTowards(levelDistance, 0f, Time.deltaTime* speed.knots);
         UpdateTotalDistance();
         if(levelDistance <= 0f)
         {
@@ -43,7 +43,7 @@ public class LevelManager : MonoBehaviour
     }
     private void UpdateTotalDistance()
     {
-        totalDistance += Time.deltaTime * speed.currentSpeed;
+        totalDistance += Time.deltaTime * speed.knots;
 
     }
 

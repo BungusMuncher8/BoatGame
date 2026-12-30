@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 
@@ -6,7 +7,7 @@ public class FishEngineReal : MonoBehaviour
     [SerializeField] private GameObject player;
     [SerializeField] private LayerMask interactable;
     [SerializeField] private GameObject lightBar;
-    [SerializeField] private GameObject prop; 
+    [SerializeField] private GameObject prop;
     [SerializeField] private HarpoonGun2 fishing;
     [SerializeField] private Transform feedPos;
     public AudioSource source;
@@ -26,14 +27,11 @@ public class FishEngineReal : MonoBehaviour
     private const float MAX_BAR_SCALE = 1.687302f;
 
     [Header("Engine Levels")]
-    public int powerStage = 0; // 0–3 bar sections
-    public int powerSet = 0;   // engine level
+    public int powerStage = 0;
+    public int powerSet = 0;
 
-    [Header("Knots")]
-    public float knots;
-    private float targetKnots;
-
-    [SerializeField] private float knotTransitionSpeed = 8f;
+    [Header("Engine Speed")]
+    public float engineKnots;
 
     private void Start()
     {
@@ -43,7 +41,7 @@ public class FishEngineReal : MonoBehaviour
         inventory = player.GetComponent<FishInventory>();
         sprite = lightBar.GetComponent<SpriteRenderer>();
 
-        UpdateKnots(true);
+        UpdateKnots();
         SetLightBar();
     }
 
@@ -60,13 +58,6 @@ public class FishEngineReal : MonoBehaviour
         {
             DrainPower();
         }
-
-        // Smoothly transition knots
-        knots = Mathf.MoveTowards(
-            knots,
-            targetKnots,
-            knotTransitionSpeed * Time.deltaTime
-        );
     }
 
     private void DrainPower()
@@ -104,7 +95,7 @@ public class FishEngineReal : MonoBehaviour
                     shouldDrain = true;
                     canFeed = true;
                     powerStage = 0;
-                    prop.GetComponent<Animator>().SetBool("Moving",false);
+                    prop.GetComponent<Animator>().SetBool("Moving", false);
                     StartCoroutine(Blink());
                 }
             }
@@ -127,23 +118,24 @@ public class FishEngineReal : MonoBehaviour
             !feedCD &&
             !player.GetComponent<PlayerMove>().isTurning)
         {
-            PlayerFeed();   
+            PlayerFeed();
         }
     }
 
-
     private void PlayerFeed()
     {
-        
         feedCD = true;
         player.GetComponent<PlayerMove>().freeze = true;
-        player.GetComponent<Rigidbody2D>().linearVelocity= Vector2.zero;
+        player.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
         player.transform.position = feedPos.position;
+
         if (player.transform.localScale.x > 0)
         {
-            player.transform.localScale = new Vector2(player.transform.localScale.x * -1, player.transform.localScale.y);
+            player.transform.localScale = new Vector2(
+                player.transform.localScale.x * -1,
+                player.transform.localScale.y
+            );
         }
-
 
         player.GetComponent<Animator>().SetTrigger("FeedFish");
         player.GetComponent<Animator>().SetBool("isFacingRight", false);
@@ -158,7 +150,7 @@ public class FishEngineReal : MonoBehaviour
         powerLevel = 100f;
 
         powerStage++;
-        prop.GetComponent<Animator>().SetBool("Moving",true);
+        prop.GetComponent<Animator>().SetBool("Moving", true);
 
         StopAllCoroutines();
 
@@ -173,18 +165,12 @@ public class FishEngineReal : MonoBehaviour
         UpdateBarColor();
         SetLightBar();
 
-        
         StartCoroutine(FeedCD());
     }
 
-    private void UpdateKnots(bool instant = false)
+    private void UpdateKnots()
     {
-        targetKnots = powerSet * 5f;
-
-        if (instant)
-        {
-            knots = targetKnots;
-        }
+        engineKnots = powerSet * 5f;
     }
 
     private void SetLightBar()
@@ -243,7 +229,6 @@ public class FishEngineReal : MonoBehaviour
     private IEnumerator FeedCD()
     {
         yield return new WaitForSeconds(0.5f);
-
         feedCD = false;
     }
 
@@ -251,5 +236,6 @@ public class FishEngineReal : MonoBehaviour
     {
         powerStage = 0;
         powerSet = 0;
+        engineKnots = 0f;
     }
 }

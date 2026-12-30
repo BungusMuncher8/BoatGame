@@ -93,7 +93,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -124,12 +124,12 @@ TextureImporter:
       name: Torn Mainsail_0
       rect:
         serializedVersion: 2
-        x: 393
-        y: 5044
-        width: 138
-        height: 210
+        x: 0
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -146,12 +146,12 @@ TextureImporter:
       name: Torn Mainsail_1
       rect:
         serializedVersion: 2
-        x: 1472
-        y: 5051
-        width: 146
-        height: 199
+        x: 1080
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -168,12 +168,12 @@ TextureImporter:
       name: Torn Mainsail_2
       rect:
         serializedVersion: 2
-        x: 2561
-        y: 5042
-        width: 134
-        height: 201
+        x: 2160
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -190,12 +190,12 @@ TextureImporter:
       name: Torn Mainsail_3
       rect:
         serializedVersion: 2
-        x: 404
-        y: 3142
-        width: 139
-        height: 195
+        x: 0
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -212,12 +212,12 @@ TextureImporter:
       name: Torn Mainsail_4
       rect:
         serializedVersion: 2
-        x: 1493
-        y: 3146
-        width: 130
-        height: 195
+        x: 1080
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -234,12 +234,12 @@ TextureImporter:
       name: Torn Mainsail_5
       rect:
         serializedVersion: 2
-        x: 2559
-        y: 3150
-        width: 142
-        height: 182
+        x: 2160
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,12 +256,12 @@ TextureImporter:
       name: Torn Mainsail_6
       rect:
         serializedVersion: 2
-        x: 413
-        y: 1222
-        width: 129
-        height: 182
+        x: 0
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,12 +278,12 @@ TextureImporter:
       name: Torn Mainsail_7
       rect:
         serializedVersion: 2
-        x: 1481
-        y: 1240
-        width: 139
-        height: 154
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -300,7 +300,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 39678d920150a4e95a1faddcce23e122
     internalID: 0
     vertices: []
     indices: 
@@ -308,7 +308,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Torn Mainsail_0: 8357568508378513782
       Torn Mainsail_1: 1463530013355147790

@@ -9,7 +9,7 @@ public class BackGroundScroller : MonoBehaviour
     public float knotsMultiplier = 0.1f;
 
     [Header("Boat reference")]
-    public FishEngineReal boat;
+    public SpeedManager boat;
 
     void Update()
     {

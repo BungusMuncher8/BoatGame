@@ -1,16 +1,18 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class SeamineSpawner : MonoBehaviour
 {
-    [Header("Refrences")]
+    [Header("References")]
     [SerializeField] public List<GameObject> mines = new List<GameObject>();
     [SerializeField] private GameObject SeaminePrefab;
     [SerializeField] private LevelManager levels;
     [SerializeField] private CamSizeManager size;
-    //private AnimatorController animController;
+
     public Floater floatScript;
+
     [Header("Settings")]
     public float spawnTimeMin;
     public float spawnTimeMax;
@@ -19,10 +21,9 @@ public class SeamineSpawner : MonoBehaviour
     public float yOffsetMin;
     public float yOffsetMax;
     public float gracePeriod;
-    // Work stuff
+
     private bool spawning = false;
     private bool canSpawn = false;
-
 
     private void Start()
     {
@@ -34,7 +35,6 @@ public class SeamineSpawner : MonoBehaviour
     {
         yield return new WaitForSeconds(gracePeriod);
         canSpawn = true;
-
     }
 
     private void Update()
@@ -44,29 +44,37 @@ public class SeamineSpawner : MonoBehaviour
             spawning = true;
             StartCoroutine(SpawnMine());
         }
+
         RemoveDestroyed();
     }
-    
 
     private IEnumerator SpawnMine()
     {
         float waitTime = Random.Range(spawnTimeMin, spawnTimeMax);
         yield return new WaitForSeconds(waitTime);
 
-        Vector3 spawnLocation = new Vector3((size.worldWidth / 2) + 2, 0, 0);
-        var mine = Instantiate(SeaminePrefab, spawnLocation, Quaternion.identity);
+        Vector3 spawnLocation = new Vector3(
+            (size.worldWidth / 2) + 2, 0, 0
+        );
+
+        var mine = Instantiate(
+            SeaminePrefab,
+            spawnLocation,
+            Quaternion.identity
+        );
+
         mine.AddComponent<Floater>();
 
         var mineFloater = mine.GetComponent<Floater>();
 
-
+        // Copy wave and total boat speed references
         mineFloater.wave = floatScript.wave;
-        mineFloater.speed = floatScript.speed;
+        mineFloater.boat = floatScript.boat;
 
         float yOffset = Random.Range(yOffsetMin, yOffsetMax);
         mineFloater.yOffset = yOffset;
 
-        mineFloater.speedMult = floatScript.speedMult;  
+        mineFloater.speedMult = floatScript.speedMult;
         mineFloater.defaultSpeed = floatScript.defaultSpeed;
 
         mines.Add(mine);
@@ -74,21 +82,24 @@ public class SeamineSpawner : MonoBehaviour
         spawning = false;
     }
 
-
     public void Restart()
     {
-        for (int i = 0; i < mines.Count; i++)
+        for (int i = mines.Count - 1; i >= 0; i--)
         {
-            Destroy(mines[i]);
+            if (mines[i] != null)
+                Destroy(mines[i]);
+
             mines.RemoveAt(i);
         }
+
         StartCoroutine(Grace());
     }
+
     private void RemoveDestroyed()
     {
-        for(int i = 0; i < mines.Count; i++)
+        for (int i = mines.Count - 1; i >= 0; i--)
         {
-            if (mines[i].gameObject == null)
+            if (mines[i] == null)
             {
                 mines.RemoveAt(i);
             }

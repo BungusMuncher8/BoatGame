@@ -145,12 +145,12 @@ TextureImporter:
       name: Loose Jib_0
       rect:
         serializedVersion: 2
-        x: 562
-        y: 4411
-        width: 424
-        height: 895
+        x: 0
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -167,12 +167,12 @@ TextureImporter:
       name: Loose Jib_1
       rect:
         serializedVersion: 2
-        x: 1616
-        y: 4384
-        width: 455
-        height: 928
+        x: 1080
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -189,12 +189,12 @@ TextureImporter:
       name: Loose Jib_2
       rect:
         serializedVersion: 2
-        x: 2596
-        y: 4402
-        width: 550
-        height: 919
+        x: 2160
+        y: 3840
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -211,12 +211,12 @@ TextureImporter:
       name: Loose Jib_3
       rect:
         serializedVersion: 2
-        x: 2646
-        y: 3632
-        width: 26
-        height: 21
+        x: 0
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -233,12 +233,12 @@ TextureImporter:
       name: Loose Jib_4
       rect:
         serializedVersion: 2
-        x: 2662
-        y: 3627
-        width: 15
-        height: 10
+        x: 1080
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,12 +255,12 @@ TextureImporter:
       name: Loose Jib_5
       rect:
         serializedVersion: 2
-        x: 555
-        y: 2467
-        width: 428
-        height: 927
+        x: 2160
+        y: 1920
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -277,12 +277,12 @@ TextureImporter:
       name: Loose Jib_6
       rect:
         serializedVersion: 2
-        x: 1621
-        y: 2489
-        width: 449
-        height: 919
+        x: 0
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -299,12 +299,12 @@ TextureImporter:
       name: Loose Jib_7
       rect:
         serializedVersion: 2
-        x: 2707
-        y: 2487
-        width: 418
-        height: 894
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1920
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -317,165 +317,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Loose Jib_8
-      rect:
-        serializedVersion: 2
-        x: 504
-        y: 1708
-        width: 26
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fba2ba82a75aff4e0800000000000000
-      internalID: -1945654569913865537
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Jib_9
-      rect:
-        serializedVersion: 2
-        x: 446
-        y: 1648
-        width: 7
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10b6921079a9695d0800000000000000
-      internalID: -3056085323774072063
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Jib_10
-      rect:
-        serializedVersion: 2
-        x: 1505
-        y: 1647
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d10b9d4e3f4d16dd0800000000000000
-      internalID: -2494478574604931043
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Jib_11
-      rect:
-        serializedVersion: 2
-        x: 1490
-        y: 1588
-        width: 17
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1d0a821b8f392a4c0800000000000000
-      internalID: -4277693999715147567
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Jib_12
-      rect:
-        serializedVersion: 2
-        x: 552
-        y: 561
-        width: 437
-        height: 904
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8a0661b8a8b7e2f30800000000000000
-      internalID: 4552712108287353000
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Jib_13
-      rect:
-        serializedVersion: 2
-        x: 1614
-        y: 568
-        width: 465
-        height: 908
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e57edbb14526d39c0800000000000000
-      internalID: -3945889585124481186
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Loose Jib_14
-      rect:
-        serializedVersion: 2
-        x: 2070
-        y: 625
-        width: 13
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fef9a1357e5ee59d0800000000000000
-      internalID: -2783534737973927953
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 34d545eba0c16489a867b94e05099731
     internalID: 0
     vertices: []
     indices: 
@@ -483,23 +329,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Loose Jib_0: -7295004813390497276
       Loose Jib_1: -8415945236993637229
-      Loose Jib_10: -2494478574604931043
-      Loose Jib_11: -4277693999715147567
-      Loose Jib_12: 4552712108287353000
-      Loose Jib_13: -3945889585124481186
-      Loose Jib_14: -2783534737973927953
       Loose Jib_2: 7708833494948801749
       Loose Jib_3: -693890987626998732
       Loose Jib_4: -8409910301706762302
       Loose Jib_5: -4311951852299179149
       Loose Jib_6: 5820715580953627211
       Loose Jib_7: -7673147119172405041
-      Loose Jib_8: -1945654569913865537
-      Loose Jib_9: -3056085323774072063
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

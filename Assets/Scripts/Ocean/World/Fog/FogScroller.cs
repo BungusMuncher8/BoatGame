@@ -6,8 +6,8 @@ public class FogScroller : MonoBehaviour
     [Header("Scroll Settings")]
     public float baseScrollSpeed = 0.1f;
 
-    [Header("Boat Engine Reference")]
-    public FishEngineReal engine;
+    [Header("Knots Reference")]
+    public SpeedManager boat;
 
     [Header("Opacity Settings")]
     [Range(0f, 1f)]
@@ -26,9 +26,9 @@ public class FogScroller : MonoBehaviour
     {
         float knots = 0f;
 
-        if (engine != null)
+        if (boat != null)
         {
-            knots = engine.knots;
+            knots = boat.knots;
         }
 
         float speedMultiplier = 1f + (knots / 10f);
