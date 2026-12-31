@@ -32,16 +32,9 @@ public enum SailCondition
 [Serializable]
 public class SailVisualSet
 {
-    [Tooltip("Animated loose-sail GameObject for this sail.")]
     public GameObject loose;
-
-    [Tooltip("Animated firm/full-sail GameObject for this sail.")]
     public GameObject firm;
-
-    [Tooltip("Animated strained-sail GameObject for this sail.")]
     public GameObject strained;
-
-    [Tooltip("Animated torn-sail GameObject for this sail.")]
     public GameObject torn;
 
     public void Show(SailCondition condition)
@@ -64,14 +57,17 @@ public class SailRigSetup
 {
     [Header("Transform and Visuals")]
     public Transform sailRoot;
+
     public SailVisualSet visuals = new SailVisualSet();
 
     [Header("Position Offsets By Sail Size")]
+    public Vector3 closedPositionOffset;
     public Vector3 oneThirdPositionOffset;
     public Vector3 twoThirdsPositionOffset;
     public Vector3 threeThirdsPositionOffset;
 
     [Header("Scale Multipliers By Sail Size")]
+    [Min(0.01f)] public float closedScale = 1f;
     [Min(0.01f)] public float oneThirdScale = 0.4f;
     [Min(0.01f)] public float twoThirdsScale = 0.7f;
     [Min(0.01f)] public float threeThirdsScale = 1f;
@@ -90,15 +86,23 @@ public class SailRigSetup
 
         originalLocalPosition = sailRoot.localPosition;
         originalLocalScale = sailRoot.localScale;
+
         originalTransformCaptured = true;
     }
 
     public Vector3 GetTargetLocalPosition(SailSize size)
     {
+        if (!originalTransformCaptured)
+            return Vector3.zero;
+
         Vector3 offset = Vector3.zero;
 
         switch (size)
         {
+            case SailSize.Closed:
+                offset = closedPositionOffset;
+                break;
+
             case SailSize.OneThird:
                 offset = oneThirdPositionOffset;
                 break;
@@ -117,10 +121,17 @@ public class SailRigSetup
 
     public Vector3 GetTargetLocalScale(SailSize size)
     {
+        if (!originalTransformCaptured)
+            return Vector3.one;
+
         float multiplier = 1f;
 
         switch (size)
         {
+            case SailSize.Closed:
+                multiplier = closedScale;
+                break;
+
             case SailSize.OneThird:
                 multiplier = oneThirdScale;
                 break;
@@ -148,14 +159,19 @@ public class SailRigSetup
 
     public void ApplyVisuals(SailSize size, SailCondition condition)
     {
+        // Keep the current sail visual active while a closing animation plays.
+        // The visuals are hidden by HideVisuals() once the transition finishes.
+        if (size == SailSize.Closed)
+            return;
+
         if (visuals != null)
-        {
-            visuals.Show(
-                size == SailSize.Closed
-                    ? SailCondition.Closed
-                    : condition
-            );
-        }
+            visuals.Show(condition);
+    }
+
+    public void HideVisuals()
+    {
+        if (visuals != null)
+            visuals.Show(SailCondition.Closed);
     }
 }
 
@@ -163,8 +179,6 @@ public class SailController : MonoBehaviour
 {
     [Header("Starting State")]
     [SerializeField] private SailSize startingSailSize = SailSize.Closed;
-    [SerializeField] private WindLevel startingWind = WindLevel.LightWind;
-    [SerializeField] private bool randomizeStartingWind = true;
 
     [Header("Sail Size Transition")]
     [Min(0.01f)]
@@ -217,7 +231,12 @@ public class SailController : MonoBehaviour
 
     public float StrainTimeRemaining
     {
-        get { return strainTimerRunning ? Mathf.Max(0f, strainTimer) : 0f; }
+        get
+        {
+            return strainTimerRunning
+                ? Mathf.Max(0f, strainTimer)
+                : 0f;
+        }
     }
 
     public float WindChangeTimeRemaining
@@ -243,16 +262,17 @@ public class SailController : MonoBehaviour
     {
         CurrentSailSize = startingSailSize;
 
-        CurrentWind = randomizeStartingWind
-            ? (WindLevel)UnityEngine.Random.Range(0, 5)
-            : startingWind;
+        // Always begin with light wind. Automatic changes can alter it later.
+        CurrentWind = WindLevel.LightWind;
 
         ScheduleNextWindChange();
-
         RefreshSailCondition();
 
-        // Apply starting sail size immediately.
         ApplyStartingTransforms();
+
+        // Ensure sails that begin closed are hidden after their initial setup.
+        if (CurrentSailSize == SailSize.Closed)
+            HideSailVisuals();
     }
 
     private void Update()
@@ -307,7 +327,13 @@ public class SailController : MonoBehaviour
             strainTimerRunning = false;
             isTorn = true;
 
+            // Torn sails are always forced to 3/3.
+            CurrentSailSize = SailSize.ThreeThirds;
+
             RefreshSailCondition();
+
+            // Transition both sails to their 3/3 transforms.
+            StartSailTransition();
 
             Debug.Log("The jib and mainsail have torn!", this);
         }
@@ -361,6 +387,10 @@ public class SailController : MonoBehaviour
 
     public void SetSailSize(SailSize newSize)
     {
+        // Players cannot change torn sail size
+        if (isTorn)
+            return;
+
         newSize = (SailSize)Mathf.Clamp((int)newSize, 0, 3);
 
         if (newSize == CurrentSailSize)
@@ -375,12 +405,8 @@ public class SailController : MonoBehaviour
 
     private void StartSailTransition()
     {
-        // Stop any previous transition.
-        // The new transition starts from the current positions and scales.
         if (sailTransition != null)
-        {
             StopCoroutine(sailTransition);
-        }
 
         sailTransition = StartCoroutine(
             TransitionSails(CurrentSailSize)
@@ -391,7 +417,6 @@ public class SailController : MonoBehaviour
     {
         float duration = Mathf.Max(0.01f, sailTransitionDuration);
 
-        // Capture starting transforms.
         Vector3 jibStartPosition = jib != null && jib.sailRoot != null
             ? jib.sailRoot.localPosition
             : Vector3.zero;
@@ -408,7 +433,6 @@ public class SailController : MonoBehaviour
             ? mainsail.sailRoot.localScale
             : Vector3.one;
 
-        // Calculate target transforms.
         Vector3 jibTargetPosition = jib != null
             ? jib.GetTargetLocalPosition(targetSize)
             : Vector3.zero;
@@ -432,11 +456,8 @@ public class SailController : MonoBehaviour
             elapsed += Time.deltaTime;
 
             float progress = Mathf.Clamp01(elapsed / duration);
-
-            // Smooth acceleration and deceleration of the transition.
             float smoothProgress = Mathf.SmoothStep(0f, 1f, progress);
 
-            // Move and scale jib.
             if (jib != null)
             {
                 jib.ApplyTransform(
@@ -445,7 +466,6 @@ public class SailController : MonoBehaviour
                 );
             }
 
-            // Move and scale mainsail independently.
             if (mainsail != null)
             {
                 mainsail.ApplyTransform(
@@ -457,23 +477,34 @@ public class SailController : MonoBehaviour
             yield return null;
         }
 
-        // Ensure exact final transforms.
         if (jib != null)
             jib.ApplyTransform(jibTargetPosition, jibTargetScale);
 
         if (mainsail != null)
             mainsail.ApplyTransform(mainTargetPosition, mainTargetScale);
 
+        // Only hide the sail objects after their shrinking animation has completed.
+        if (targetSize == SailSize.Closed)
+            HideSailVisuals();
+
         sailTransition = null;
     }
 
     public void RepairSail()
     {
+        if (!isTorn)
+            return;
+
         isTorn = false;
         strainTimerRunning = false;
         strainTimer = 0f;
 
+        // repaired sails are closed
+        CurrentSailSize = SailSize.Closed;
+
         RefreshSailCondition();
+
+        StartSailTransition();
     }
 
     private void RefreshSailCondition()
@@ -501,11 +532,11 @@ public class SailController : MonoBehaviour
 
     private SailCondition CalculateCondition()
     {
-        if (CurrentSailSize == SailSize.Closed)
-            return SailCondition.Closed;
-
         if (isTorn)
             return SailCondition.Torn;
+
+        if (CurrentSailSize == SailSize.Closed)
+            return SailCondition.Closed;
 
         if (CurrentWind == WindLevel.NoWind)
             return SailCondition.Loose;
@@ -551,5 +582,14 @@ public class SailController : MonoBehaviour
 
         if (mainsail != null)
             mainsail.ApplyVisuals(CurrentSailSize, CurrentCondition);
+    }
+
+    private void HideSailVisuals()
+    {
+        if (jib != null)
+            jib.HideVisuals();
+
+        if (mainsail != null)
+            mainsail.HideVisuals();
     }
 }

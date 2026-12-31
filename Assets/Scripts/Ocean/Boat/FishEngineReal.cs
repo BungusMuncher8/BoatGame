@@ -20,6 +20,7 @@ public class FishEngineReal : MonoBehaviour
     [SerializeField] private float drainSpeed = 10f;
     [SerializeField] private bool shouldDrain;
     [SerializeField] private bool canFeed = true;
+    [SerializeField] private float feedCooldown = 0.5f;
 
     private bool feedCD = false;
 
@@ -228,7 +229,7 @@ public class FishEngineReal : MonoBehaviour
 
     private IEnumerator FeedCD()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(feedCooldown);
         feedCD = false;
     }
 
