@@ -242,12 +242,12 @@ public class HarpoonGun2 : MonoBehaviour
         }
         Debug.Log(harpoon.transform.rotation.eulerAngles);
         Vector3 harpRotation = harpoon.transform.rotation.eulerAngles;
-        if(harpRotation.z >= 0 && harpRotation.z <=90)
-        {
-            player.GetComponent<BodyManager>().harpoonFacingUp = false;
-        }else if (harpRotation.z <= 360 && harpRotation.z >=280)
+        if(harpRotation.z >= 0 && harpRotation.z <=15 || harpRotation.z <= 360 && harpRotation.z >= 320 )
         {
             player.GetComponent<BodyManager>().harpoonFacingUp = true;
+        }else 
+        {
+            player.GetComponent<BodyManager>().harpoonFacingUp = false;
         }
     }
 
