@@ -84,7 +84,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1616043784, guid: 329451fe11ca7bd40b3c293c64efe8ef, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -131,8 +131,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Floater
   wave: {fileID: 0}
-  speed: {fileID: 0}
-  yOffset: 0
+  boat: {fileID: 0}
+  yOffset: 0.5
   speedMult: 0.24
   defaultSpeed: 0.7
 --- !u!114 &3976191982178895294
