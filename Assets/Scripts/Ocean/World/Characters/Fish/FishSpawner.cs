@@ -79,6 +79,7 @@ public class FishSpawner : MonoBehaviour
 
             fishScript.speed = speedTemp;
             fishScript.cam = cam;
+            fishScript.camSizeManager = cam.GetComponent<CamSizeManager>();
 
             fishs.GetComponent<FloaterMovement>().cam = cam;
 

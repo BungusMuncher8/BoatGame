@@ -7,7 +7,7 @@ public class Fish : MonoBehaviour
     [SerializeField] private SpriteMask mask;
 
     private float size;
-    private CamSizeManager camSizeManager;
+    public CamSizeManager camSizeManager;
 
     public Transform bobber;
 
@@ -65,24 +65,32 @@ public class Fish : MonoBehaviour
             mask.sprite = fishSwimRender.sprite;
 
         if (swim)
+        {
             fishySwim();
+            
+        }
+            
     }
 
     private void fishySwim()
     {
+        
         if (cam == null || camSizeManager == null)
+        {
             return;
-
+            
+        }  
+   
         // Get total boat speed, including sail bonuses
         float boatKnots = boat != null ? boat.knots : 0f;
-
+    
         // Calculate left edge of camera
         leftX = cam.transform.position.x -
                 camSizeManager.worldWidth / 2;
 
         // Calculate swimming speed
         float swimmingSpeed = speed + (boatKnots * knotsMultiplier);
-
+        
         // Move fish
         transform.position = Vector2.MoveTowards(
             transform.position,
